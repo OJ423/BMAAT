@@ -1,0 +1,8 @@
+Welcome to the Document Agent Builder!
+
+This is a sample document to test the processing pipeline.
+The system can handle multiple paragraphs and will chunk
+them appropriately for processing.
+
+You can add your own business documents here to test
+the functionality.
